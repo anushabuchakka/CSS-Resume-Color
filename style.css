@@ -1,0 +1,112 @@
+body{
+background-color:#f7f8fa;
+font-family:Arial white;
+margin:40px;
+}
+
+/* Introduction */
+#main{
+background-color:#d8d2ed;
+text-align:center;
+padding:15px;
+margin-bottom:20px;
+}
+
+#main h1{
+color:#e3e8ecf0;
+}
+
+#main p{
+color:hsla(210, 3%, 74%, 0.957);
+}
+
+/* Contact */
+#contact{
+background-color:#b0f7fb;
+text-align:center;
+padding:10px;
+margin-bottom:20px;
+}
+
+#contact h2{
+color:#000c0604;
+}
+
+#contact p{
+color:#2e0505;
+}
+
+/* Career */
+#career{
+background-color:#aedcb1;
+padding:10px;
+margin-bottom:20px;
+}
+
+#career h2{
+color:#033903;
+}
+
+#career p{
+color:#3d2208;
+}
+
+/* Education */
+#education{
+background-color:#e9c995;
+padding:10px;
+margin-bottom:20px;
+}
+
+#education h2{
+color:#3b2a0e;
+}
+
+#education p{
+color:#43035a;
+}
+
+/* Skills */
+#skills{
+background-color:#e295ec;
+padding:10px;
+margin-bottom:20px;
+}
+
+#skills h2{
+color:#36133a;
+}
+
+#skills li{
+color:#0c4511;
+}
+
+/* Projects */
+#projects{
+background-color:#e29c7c;
+padding:10px;
+margin-bottom:20px;
+}
+
+#projects h2{
+color:#200f06;
+}
+
+#projects p{
+color:#6c0719;
+}
+
+/* Soft Skills */
+#soft{
+background-color:#d096aa;
+padding:10px;
+margin-bottom:20px;
+}
+
+#soft h2{
+color:#34031b;
+}
+
+#soft li{
+color:#290e2a;
+}
